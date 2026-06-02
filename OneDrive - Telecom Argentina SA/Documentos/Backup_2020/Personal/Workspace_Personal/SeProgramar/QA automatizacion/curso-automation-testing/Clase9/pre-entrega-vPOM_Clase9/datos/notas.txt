@@ -1,0 +1,8 @@
+"password_valido": "clave_falsa",
+
+Cambie la pass adrede para que falle, solo para ver como reportaba fallas.
+Y también, vas a ver que agregue una función mas para que solo en caso de fallas, tome una captura de pantalla como evidencia del error.
+
+Saludos!
+
+PD: "password_valido": "secret_sauce",

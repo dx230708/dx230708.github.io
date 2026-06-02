@@ -1,0 +1,3 @@
+2026/04/13:
+-El antivirus corporativo pone en cuarentena el .exe
+-Genere una nueva solución directamente con .bat

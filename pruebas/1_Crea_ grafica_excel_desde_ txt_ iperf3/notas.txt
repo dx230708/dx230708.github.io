@@ -1,0 +1,12 @@
+Para usarlos:
+
+Copiá ambos archivos (AnalizadorIperf.bat y iperf_analyzer.py) en la misma carpeta
+Doble click en AnalizadorIperf.bat
+La primera vez instala openpyxl automáticamente si no lo tenés
+Seleccionás la carpeta con los .txt y genera el Excel
+
+Los .bat y .py no deberían tener problemas con el antivirus por ser archivos de texto plano.
+
+NOTAS: iperf_analyzer.py0 fue la primer version que no pregunta si quiero procesar otra carpeta
+
+---------------------------------------

@@ -1,0 +1,13 @@
+Para poder generar el reporte .html interactivo, instalar la extensión de reportes de Pytest:
+pip install pytest-html
+--
+##Ejecución Final de Entrega
+Una vez guardados todos los archivos, ejecutar:
+pytest -v --html=reports/reporte.html --self-contained-html
+--
+Las capturas de pantalla de evidencia en caso de fallos se guardarán automáticamente en la carpeta reports/.
+Junto con el archivo reporte.html.
+---
+Subida a GitHub
+git add, git commit , git push
+GitHub (pre-entrega-automation-testing-PIng)
